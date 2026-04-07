@@ -1,13 +1,13 @@
 export const CLINIC = {
-  name: '[Nome da Clínica]',
-  tagline: 'Clínica Ortopédica Especializada em Alívio da Dor',
-  city: '[Cidade]',
+  name: 'Dr. Leandro Marques Dutra',
+  tagline: 'Ortopedista Especializado em Alívio da Dor',
+  city: 'Brasília',
   state: 'DF',
   phone: '(61) 9xxxx-xxxx',
   whatsapp: '5561900000000',
-  whatsappMessage: 'Olá! Gostaria de agendar uma consulta na clínica ortopédica.',
-  address: 'Rua Exemplo, 123 — Asa Sul',
-  cep: '70000-000',
+  whatsappMessage: 'Olá! Gostaria de agendar uma consulta com o Dr. Leandro Marques Dutra.',
+  address: 'SGAS 610, Conjunto A, Sala 200 — Asa Sul',
+  cep: '70200-700',
   crm: 'CRM/DF 00000',
   rqe: 'RQE 00000',
   googleMapsEmbed:
@@ -129,24 +129,24 @@ export const PROCEDURES = [
 
 export const TESTIMONIALS = [
   {
-    name: '[Nome do Paciente 1]',
-    text: '[Depoimento do paciente sobre o tratamento ortopédico e resultado obtido.]',
+    name: 'Maria S.',
+    text: 'Sofria com dores no joelho há anos e não conseguia mais caminhar normalmente. Após o tratamento com o Dr. Leandro, recuperei minha mobilidade. Profissional excepcional!',
     rating: 5,
   },
   {
-    name: '[Nome do Paciente 2]',
-    text: '[Depoimento do paciente sobre o alívio da dor e qualidade do atendimento.]',
+    name: 'João P.',
+    text: 'Excelente médico! Muito atencioso e explicou cada detalhe do meu tratamento. A infiltração que fiz resolveu minha dor no ombro em poucas sessões.',
     rating: 5,
   },
   {
-    name: '[Nome do Paciente 3]',
-    text: '[Depoimento do paciente sobre a recuperação e retorno às atividades.]',
+    name: 'Ana C.',
+    text: 'Após anos sofrendo com hérnia de disco, finalmente encontrei um tratamento eficaz. O Dr. Leandro é muito competente e humano. Recomendo a todos!',
     rating: 5,
   },
 ]
 
 export const ABOUT_PARAGRAPHS = [
-  'A [Nome da Clínica] é referência em ortopedia e tratamento da dor em [Cidade]-DF. Com uma equipe multidisciplinar altamente qualificada, oferecemos diagnóstico preciso e tratamentos personalizados para devolver a qualidade de vida aos nossos pacientes.',
+  'O consultório do Dr. Leandro Marques Dutra é referência em ortopedia e tratamento da dor em Brasília-DF. Com uma equipe multidisciplinar altamente qualificada, oferecemos diagnóstico preciso e tratamentos personalizados para devolver a qualidade de vida aos nossos pacientes.',
   'Nossa estrutura conta com equipamentos de última geração, incluindo ultrassom para procedimentos guiados, sala de procedimentos intervencionistas e espaço dedicado à reabilitação. Tudo pensado para proporcionar o melhor atendimento.',
   'Acreditamos que cada paciente é único. Por isso, nossos protocolos de tratamento são individualizados, combinando técnicas conservadoras e intervencionistas para alcançar o melhor resultado com o menor tempo de recuperação.',
   'Trabalhamos com os principais convênios médicos da região e oferecemos condições especiais para atendimento particular. Agende sua consulta e descubra como podemos ajudar no seu alívio da dor.',

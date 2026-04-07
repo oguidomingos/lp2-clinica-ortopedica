@@ -1,5 +1,5 @@
 import { Shield, Award, Users, Clock } from 'lucide-react'
-import { ABOUT_PARAGRAPHS, getWhatsAppUrl } from '../data/config'
+import { CLINIC, ABOUT_PARAGRAPHS, getWhatsAppUrl } from '../data/config'
 
 const highlights = [
   { icon: Shield, label: 'Equipe Certificada' },
@@ -58,9 +58,30 @@ export function About() {
               ))}
             </div>
 
-            <div className="mt-6 bg-primary-50 rounded-2xl p-6 border border-primary-100">
-              <div className="aspect-[4/3] bg-primary-100 rounded-xl flex items-center justify-center">
-                <span className="text-primary-400 text-sm">[Foto da equipe / clínica]</span>
+            {/* Doctor profile card */}
+            <div className="mt-6 relative overflow-hidden bg-gradient-to-br from-primary-800 to-primary-900 rounded-2xl p-8 text-center">
+              {/* Medical cross pattern overlay */}
+              <div className="absolute inset-0 pattern-medical" />
+
+              <div className="relative">
+                {/* Initials circle */}
+                <div className="mx-auto w-24 h-24 rounded-full bg-gradient-to-br from-gold-300 to-gold-500 flex items-center justify-center mb-4 shadow-lg">
+                  <span className="font-[family-name:var(--font-display)] text-3xl font-bold text-primary-900">
+                    LMD
+                  </span>
+                </div>
+
+                <h3 className="font-[family-name:var(--font-display)] text-xl font-bold text-white mb-1">
+                  Dr. Leandro Marques Dutra
+                </h3>
+                <p className="text-gold-300 text-sm font-medium mb-3">
+                  Ortopedista | Medicina da Dor
+                </p>
+
+                <div className="flex flex-col items-center gap-1 text-xs text-primary-200">
+                  <span>{CLINIC.crm}</span>
+                  <span>{CLINIC.rqe}</span>
+                </div>
               </div>
             </div>
           </div>

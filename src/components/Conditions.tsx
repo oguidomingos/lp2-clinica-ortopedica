@@ -2,6 +2,7 @@ import { Activity, Spline, Dumbbell, BrainCircuit } from 'lucide-react'
 import { CONDITIONS, getWhatsAppUrl } from '../data/config'
 
 const categoryIcons = [Activity, Spline, Dumbbell, BrainCircuit]
+const borderColors = ['border-l-primary-500', 'border-l-gold-300', 'border-l-primary-700', 'border-l-gold-500']
 
 export function Conditions() {
   return (
@@ -23,10 +24,11 @@ export function Conditions() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {CONDITIONS.map((group, i) => {
             const Icon = categoryIcons[i]
+            const borderColor = borderColors[i]
             return (
               <div
                 key={group.category}
-                className="animate-scale-in bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition-shadow"
+                className={`animate-scale-in border-l-4 ${borderColor} bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition-shadow`}
                 style={{ animationDelay: `${i * 0.1}s` }}
               >
                 <div className="inline-flex items-center justify-center w-12 h-12 bg-primary-100 rounded-xl mb-4">

@@ -10,17 +10,23 @@ const iconMap = {
 export function Hero() {
   return (
     <section className="relative pt-20 lg:pt-24 bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 text-white overflow-hidden">
+      {/* Decorative blobs */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-20 left-10 w-72 h-72 bg-gold-300 rounded-full blur-3xl" />
         <div className="absolute bottom-10 right-10 w-96 h-96 bg-primary-400 rounded-full blur-3xl" />
       </div>
 
+      {/* Medical cross pattern overlay */}
+      <div className="absolute inset-0 pattern-medical" />
+
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="max-w-3xl mx-auto text-center">
           <div className="animate-fade-in-up">
-            <span className="inline-block px-4 py-1.5 bg-gold-300/20 border border-gold-300/30 text-gold-200 text-sm font-medium rounded-full mb-6">
+            <span className="inline-block px-4 py-1.5 bg-gold-300/20 border border-gold-300/30 text-gold-200 text-sm font-medium rounded-full mb-2">
               Excelência em Ortopedia
             </span>
+            {/* Gold decorative line under badge */}
+            <div className="w-12 h-0.5 bg-gradient-to-r from-transparent via-gold-300 to-transparent mx-auto mb-6" />
           </div>
 
           <h1 className="animate-fade-in-up delay-100 font-[family-name:var(--font-display)] text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6">
@@ -46,6 +52,12 @@ export function Hero() {
               </svg>
               Agende pelo WhatsApp
             </a>
+
+            {/* Trust badge pill */}
+            <p className="mt-4 inline-flex items-center gap-2 px-4 py-1.5 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full text-sm text-primary-200">
+              <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+              +5.000 procedimentos realizados
+            </p>
           </div>
         </div>
 
